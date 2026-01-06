@@ -1,0 +1,22 @@
+.App{
+  text-align: center;
+  padding: 0px 10px;
+}
+
+main{
+  max-width: 1200px;
+  min-width: 90vh;
+  margin: auto;
+  padding: 10px;
+}
+
+.light{
+  background: #f5f5f5;
+  color: #333333;
+  transition: all 0.5s;
+}
+.dark{
+  background: #333333;
+  color: #f5f5f5;
+    transition: all 0.5s;
+}
